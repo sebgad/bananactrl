@@ -35,7 +35,7 @@ TEST(Config, DefaultsMatchArduinoFactorySettings)
     EXPECT_EQ(c.led.frequencyHz, 500U);
     EXPECT_EQ(c.led.resolutionBits, 8U);
     EXPECT_EQ(c.led.channelGains, (banana::config::RgbGains{1.0F, 1.0F, 1.0F}));
-    EXPECT_EQ(c.led.colorGains, (banana::config::ColorGains{1.0F, 1.0F, 1.0F, 1.0F, 1.0F, 1.0F}));
+    EXPECT_EQ(c.led.colorGains, (banana::config::ColorGains{1.0F, 1.0F, 1.0F, 1.0F, 1.0F, 1.0F, 1.0F}));
     EXPECT_TRUE(c.signal.filterActive);
     EXPECT_EQ(c.system.timeToStandby.count(), 3600);
 }

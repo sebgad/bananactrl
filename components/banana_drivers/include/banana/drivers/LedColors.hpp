@@ -37,8 +37,8 @@ namespace banana::drivers {
     case io::LedColor::White:
         rgb = {100.0F * f.white, 100.0F * f.white, 100.0F * f.white};
         break;
-    case io::LedColor::Magenta: // #E20074, no colour gain of its own (not in params.json)
-        rgb = {226.0F, 0.0F, 116.0F};
+    case io::LedColor::Magenta: // Telekom magenta #E20074
+        rgb = {226.0F * f.magenta, 0.0F, 116.0F * f.magenta};
         break;
     }
     if (channelGains) {

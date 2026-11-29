@@ -90,6 +90,7 @@ std::string toJson(const Config& c)
     led["GainFactorColorOrange"] = c.led.colorGains.orange;
     led["GainFactorColorPurple"] = c.led.colorGains.purple;
     led["GainFactorColorWhite"] = c.led.colorGains.white;
+    led["GainFactorColorMagenta"] = c.led.colorGains.magenta;
 
     doc["Signal"]["SigFilterActive"] = c.signal.filterActive;
     doc["System"]["TimeToStandby"] = static_cast<std::uint32_t>(c.system.timeToStandby.count());
@@ -172,6 +173,7 @@ Result<ParsedConfig> fromJson(std::string_view json, const Config& base)
     read(led, "GainFactorColorOrange", c.led.colorGains.orange, ok);
     read(led, "GainFactorColorPurple", c.led.colorGains.purple, ok);
     read(led, "GainFactorColorWhite", c.led.colorGains.white, ok);
+    read(led, "GainFactorColorMagenta", c.led.colorGains.magenta, ok);
 
     read(doc["Signal"], "SigFilterActive", c.signal.filterActive, ok);
     read(doc["System"], "TimeToStandby", c.system.timeToStandby, ok);

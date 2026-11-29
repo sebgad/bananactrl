@@ -107,6 +107,7 @@ struct ColorGains {
     float orange = 1.0F;
     float purple = 1.0F;
     float white = 1.0F;
+    float magenta = 1.0F; ///< steam mode (not in Arduino params.json)
 
     friend constexpr bool operator==(const ColorGains&, const ColorGains&) = default;
 };

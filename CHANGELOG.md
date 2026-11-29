@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- `GainFactorColorMagenta` (settings section `LED`): brightness of the magenta steam mode LED, like the
+  other status colours. Default 1 (unchanged brightness).
+
 ## [1.0.2] - 2026-10-16
 
 ### Fixed

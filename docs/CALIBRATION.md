@@ -45,7 +45,7 @@ it in % of `HighLimitManipulation`. Temperatures in °C, temperature differences
 | SSR | `SsrFreq`, `PwmSsrResolution` | 15, 8 | same | PWM of the solid-state relay (Hz, bits) |
 | LED | `RwmRgbFreq`, `RwmRgbResolution` | 500, 8 | same | PWM of the status LED (Hz, bits) |
 | LED | `GainFactorRed`, `…Green`, `…Blue` | 1 | 1 | brightness per LED channel |
-| LED | `GainFactorColorRed`, `…Green`, `…Blue`, `…Orange`, `…Purple`, `…White` | 1 | 0.075–0.5 | brightness per status colour |
+| LED | `GainFactorColorRed`, `…Green`, `…Blue`, `…Orange`, `…Purple`, `…White`, `…Magenta` | 1 | 0.075–0.5 | brightness per status colour |
 | Signal | `SigFilterActive` | on | on | moving average over the last 12 ADC readings |
 | System | `TimeToStandby` | 3600 | 7200 | seconds after power-on until standby |
 
@@ -315,8 +315,9 @@ want.
 The LED colours are mixed from three PWM channels (`RwmRgbFreq` 500 Hz, `RwmRgbResolution` 8 bit; there is
 no reason to change them). Two kinds of brightness factors:
 
-- `GainFactorColorRed`, `…Green`, `…Blue`, `…Orange`, `…Purple`, `…White`: brightness of one status colour
-  (0…1). On this machine 0.075–0.5, so the LED does not glare. Magenta (steam) has no factor of its own.
+- `GainFactorColorRed`, `…Green`, `…Blue`, `…Orange`, `…Purple`, `…White`, `…Magenta`: brightness of one
+  status colour (0…1). On this machine 0.075–0.5, so the LED does not glare. `GainFactorColorMagenta` (steam
+  mode) is new in this firmware, the Arduino firmware has no steam colour.
 - `GainFactorRed`, `…Green`, `…Blue`: brightness of one LED channel for all colours, to balance an LED
   whose channels differ in brightness. Not applied to purple (fault), which is always clearly visible.
 

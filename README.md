@@ -119,7 +119,7 @@ The settings page never shows the stored Wi-Fi password; leaving the field empty
 | purple           | fault (heater off, except for a Wi-Fi fault)             |
 
 Pulsing = fading in and out once per 2 s, blinking = on/off once per second. Brightness per colour: settings
-section `LED` (magenta, Telekom #E20074, has no factor of its own; only the channel factors apply).
+section `LED` (`GainFactorColor…`; magenta, Telekom #E20074, is `GainFactorColorMagenta`).
 
 ### Steam mode
 

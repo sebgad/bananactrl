@@ -160,6 +160,7 @@ TEST(ConfigJson, WritesArduinoKeyNames)
     const std::string json = toJson(Config{});
     for (const char* key :
          {"\"wifiSSID\"", "\"HighTresholdValue\"", "\"PwmSsrResolution\"", "\"GainFactorColorWhite\"",
+          "\"GainFactorColorMagenta\"",
           "\"SigFilterActive\"", "\"TimeToStandby\"", "\"BrewFfGain\"", "\"ReadyBand\"",
           "\"SteamDetectionActivate\"", "\"SteamEnterTemp\"", "\"SteamExitTemp\"", "\"SteamReadyTemp\"",
           "\"SteamReadyLeaveTemp\"", "\"SteamPidTarget\"", "\"SteamPidTimeout\"", "\"SteamPidPropFactor\"",

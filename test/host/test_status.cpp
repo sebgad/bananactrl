@@ -126,6 +126,8 @@ TEST(RgbCounts, GainsSaturationAndResolution)
     using Rgb = std::array<std::uint32_t, 3>;
     EXPECT_EQ(rgbCounts(LedColor::White, true, led), (Rgb{255, 75, 0})); // 300 -> 255, 150*0.5, negative -> 0
     EXPECT_EQ(rgbCounts(LedColor::White, false, led), (Rgb{150, 150, 150})); // gains off (fault colour)
+    led.colorGains.magenta = 0.5F;
+    EXPECT_EQ(rgbCounts(LedColor::Magenta, false, led), (Rgb{113, 0, 58})); // steam: own colour gain
     led.resolutionBits = 10;
     EXPECT_EQ(rgbCounts(LedColor::White, true, led), (Rgb{300, 75, 0})); // 0..255 scale is not rescaled
 }
